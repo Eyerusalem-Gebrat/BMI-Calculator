@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+  <title>BMI-Calculator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="title">
+    BMI Calculator
+    </div>
+  <form>
+    <label class="lables" >
+      Age
+    <input class="enter js-age" type="text" placeholder="Enter your age" required> 
+    </label>
+    <label class="lables">
+      Height(cm)
+    <input class="enter js-height" type="text" placeholder="Enter your height" required> 
+    </label>
+    <label class="lables">
+      Weight(Kg)
+    <input class="enter js-weight" type="text" placeholder="Enter your weight" required> 
+    </label>
+
+    <div class="gender-buttons">
+      <button class="gender">Male</button>
+      <button class="gender">Female</button>
+    </div>
+    
+
+    <button class="calculate" type="submit">Calculate BMI</button>
+
+    <div class="resut-lable">BMI:</div>
+    <div class="result js-bmi"></div>
+    <div class="resut-lable">Result:</div>
+    <div class="result js-conclusion"></div>
+
+  </form>
+ <script src="bmi.js"></script>
+  
+</body>
+</html>
